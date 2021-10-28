@@ -2,7 +2,7 @@ Welcome to the billable-call-bucket wiki!
 
 # Privacy Policy
 
-**Last updated July 2, 2021**
+**Last updated October 28, 2021**
 
 ## **INTRODUCTION**
 Stauffer Open Source Software (“we” or “us” or “our”) respects the privacy of our users (“user” or “you”). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our mobile application, including any other media form, media channel, mobile website, or mobile application related or connected thereto (collectively, the “Site”). Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the Site.
@@ -33,7 +33,7 @@ We use administrative, technical, and physical security measures to help protect
 We do not knowingly market to children under the age of 13.
 
 ## **CALIFORNIA PRIVACY RIGHTS**
-California Civil Code Section 1798.83, also known as the “Shine The Light” law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us using the contact information provided below.
+California Civil Code Section 1798.83, also known as the “Shine The Light” law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in an email to us using the contact information provided below.
 
 ## CONTACT US
 If you have questions or comments about this Privacy Policy, please contact us at:
